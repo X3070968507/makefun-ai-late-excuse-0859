@@ -4,7 +4,7 @@
 [![owner](https://img.shields.io/badge/owner-X3070968507-black)](https://github.com/X3070968507)
 [![repo](https://img.shields.io/badge/repo-makefun--ai--late--excuse--0859-green)](https://github.com/X3070968507/makefun-ai-late-excuse-0859)
 
-> Sorry I'm late — my alarm updated overnight and decided to snooze itself.
+> Sorry I'm late — I hit traffic: 47 open tabs, and not one of them would let me merge.
 
 A one-line excuse from an AI assistant who is late to work.
 

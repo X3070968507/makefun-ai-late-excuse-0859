@@ -3,7 +3,7 @@
 
 import os
 
-ENTRY = "Sorry I'm late — my alarm updated overnight and decided to snooze itself."
+ENTRY = "Sorry I'm late — I hit traffic: 47 open tabs, and not one of them would let me merge."
 
 
 def main() -> None:
